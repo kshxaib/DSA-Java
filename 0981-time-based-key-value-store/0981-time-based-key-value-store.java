@@ -14,7 +14,7 @@ class TimeMap {
         }
 
         map.get(key).put(timestamp, value);
-        timestamps.get(key).add(timestamp);
+        timestamps.get(key).add(timestamp);              // Timestamps arrive in strictly increasing order
     }
     
     public String get(String key, int timestamp) {
@@ -32,7 +32,7 @@ class TimeMap {
             int mid = low + (high - low) / 2;
 
             if (times.get(mid) <= timestamp) {
-                ans = map.get(key).get(times.get(mid));
+                ans = map.get(key).get(times.get(mid)); 
                 low = mid + 1;
             } else {
                 high = mid - 1;
