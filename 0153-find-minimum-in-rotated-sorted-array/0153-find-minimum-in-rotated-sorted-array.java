@@ -7,14 +7,14 @@ class Solution {
         int high = n-1;
 
         while(low <= high){
-            int mid = low + (high - low)/2;
+            int mid = low + (high - low) / 2;
 
             if(nums[low] <= nums[mid]){
-                min = Math.min(min, nums[low]);
-                low = mid +1; 
+                min = Math.min(min, nums[low]);            
+                low = mid + 1;                           
             } else {
-                min = Math.min(min, nums[mid]);
-                high = mid -1;
+                min = Math.min(min, nums[mid]);            
+                high = mid - 1;                            
             }
         }
 
