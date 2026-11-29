@@ -9,7 +9,7 @@ class Solution {
             return findMedianSortedArrays(nums2, nums1);
         }
 
-        int leftPartitionSize = (total +1) / 2;
+        int leftPartitionSize = (total + 1) / 2;
 
         int low = 0;
         int high = n;
@@ -24,6 +24,7 @@ class Solution {
             int right1 = partition1 == n ? Integer.MAX_VALUE : nums1[partition1];
             int right2 = partition2 == m ? Integer.MAX_VALUE : nums2[partition2];
 
+            // Valid partition condition
             if(left1 <= right2 && left2 <= right1){
                 if(total % 2 == 1){
                     return Math.max(left1, left2);
@@ -33,9 +34,9 @@ class Solution {
             }
 
             if(left1 > left2){
-                high = partition1 -1;
+                high = partition1 - 1;
             } else {
-                low = partition1 +1;
+                low = partition1 + 1;
             }
         }
 
