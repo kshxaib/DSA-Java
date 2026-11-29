@@ -1,0 +1,39 @@
+class Solution {
+    public int minEatingSpeed(int[] piles, int h) {
+        int n = piles.length;
+
+        int max = Integer.MIN_VALUE;
+        for(int i=0; i<n; i++){
+            max = Math.max(max, piles[i]);
+        }
+
+        int minBananaPerHr = max;
+
+        int low = 1;
+        int high = max; 
+
+        while(low <= high){
+            int mid = low + (high - low) / 2;
+            int totalHrs = calculateTotalHours(piles, mid);
+
+            if(totalHrs <= h){
+                minBananaPerHr = mid;
+                high = mid -1;
+            } else {
+                low = mid +1;
+            }
+        }
+
+        return minBananaPerHr;
+    }
+
+    private int calculateTotalHours(int piles[], int speed){
+        int totalHr = 0;
+
+        for(int i=0; i<piles.length; i++){
+            totalHr += Math.ceil((double) piles[i] / speed);
+        }
+
+        return totalHr;
+    }
+}
