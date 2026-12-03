@@ -72,6 +72,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0133-clone-graph](https://github.com/kshxaib/DSA-Java/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/kshxaib/DSA-Java/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/kshxaib/DSA-Java/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/kshxaib/DSA-Java/tree/master/0146-lru-cache) |
 | [0208-implement-trie-prefix-tree](https://github.com/kshxaib/DSA-Java/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/kshxaib/DSA-Java/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kshxaib/DSA-Java/tree/master/0242-valid-anagram) |
@@ -279,6 +280,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/kshxaib/DSA-Java/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/kshxaib/DSA-Java/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/kshxaib/DSA-Java/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/kshxaib/DSA-Java/tree/master/0211-design-add-and-search-words-data-structure) |
@@ -318,6 +320,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0138-copy-list-with-random-pointer](https://github.com/kshxaib/DSA-Java/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/kshxaib/DSA-Java/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/kshxaib/DSA-Java/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/kshxaib/DSA-Java/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/kshxaib/DSA-Java/tree/master/0206-reverse-linked-list) |
 | [0355-design-twitter](https://github.com/kshxaib/DSA-Java/tree/master/0355-design-twitter) |
 ## Recursion
@@ -545,4 +548,8 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/kshxaib/DSA-Java/tree/master/0778-swim-in-rising-water) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/kshxaib/DSA-Java/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
