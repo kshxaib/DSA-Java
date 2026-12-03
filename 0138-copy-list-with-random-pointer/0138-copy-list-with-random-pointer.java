@@ -1,59 +1,24 @@
 class Solution {
     public Node copyRandomList(Node head) {
-        if(head == null){
-            return head;
-        }        
+        Map<Node, Node> map = new HashMap<>();
+        
+        Node temp = head;
+        while(temp != null){
+            Node copyNode = new Node(temp.val);
+            map.put(temp, copyNode);
 
-        insertCopyInBetween(head);
-
-        connectRandomPointers(head);
-
-        return extractCopiedList(head);
-    }
-
-    private void insertCopyInBetween(Node head){
-        Node curr = head;
-
-        while(curr != null){
-            Node nextNode = curr.next;
-            Node copyNode = new Node(curr.val);
-
-            copyNode.next = nextNode;
-            curr.next = copyNode;
-
-            curr = nextNode;
-        }
-    }
-
-    private void connectRandomPointers(Node head){
-        Node curr = head;
-
-        while(curr != null){
-            Node copiedNode = curr.next;
-
-            if(curr.random != null){
-                copiedNode.random = curr.random.next;
-            } else {
-                copiedNode.random = null;
-            }
-
-            curr = curr.next.next;
-        }
-    }
-
-    private Node extractCopiedList(Node head){
-        Node dummy = new Node(-1);
-        Node dTemp = dummy;
-
-        Node curr = head;
-        while(curr != null){
-            dTemp.next = curr.next;
-            dTemp = dTemp.next;
-
-            curr.next = curr.next.next;
-            curr = curr.next;
+            temp = temp.next;
         }
 
-        return dummy.next;
+        temp = head;
+        while(temp != null){
+            Node copiedNode = map.get(temp);
+            copiedNode.next = map.get(temp.next);
+            copiedNode.random = map.get(temp.random);
+
+            temp = temp.next;
+        }
+
+        return map.get(head);
     }
 }
