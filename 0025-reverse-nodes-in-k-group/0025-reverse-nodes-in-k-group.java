@@ -3,11 +3,11 @@ class Solution {
         ListNode temp = head;
         ListNode prev = null;
 
-        while(temp != null){
+        while (temp != null) {
             ListNode kthNode = findKthNode(temp, k);
 
-            if(kthNode == null){
-                if(prev != null){
+            if (kthNode == null) {
+                if (prev != null) {
                     prev.next = temp;
                 }
                 break;
@@ -18,25 +18,26 @@ class Solution {
 
             reverse(temp);
 
-            if(temp == head){
+            if (temp == head) {
                 head = kthNode;
             } else {
                 prev.next = kthNode;
             }
 
-            prev = temp;
-            temp = nextNode;
+            prev = temp; // temp is now the tail of reversed group
+            temp = nextNode; // Move to the next group
         }
 
         return head;
     }
 
-    public ListNode findKthNode(ListNode temp, int k) {
+    private ListNode findKthNode(ListNode temp, int k) {
         int count = 1;
         while (temp != null && count < k) {
             temp = temp.next;
             count++;
         }
+
         return temp;
     }
 
