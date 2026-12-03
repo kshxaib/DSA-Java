@@ -7,9 +7,10 @@ class Solution {
         PriorityQueue<ListNode> pq = new PriorityQueue<>((a, b) -> a.val - b.val);
 
         for(int i=0; i<lists.length; i++){
-            ListNode temp = lists[i];
-            if(temp != null){
-                pq.add(temp);
+            ListNode list = lists[i];
+
+            if(list != null){
+                pq.add(list);
             }
         }
 
