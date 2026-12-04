@@ -1,6 +1,6 @@
 class Solution {
     public int goodNodes(TreeNode root) {
-        return dfs(root, Integer.MIN_VALUE);        
+        return dfs(root, Integer.MIN_VALUE);  
     }
 
     private int dfs(TreeNode node, int maxTillNow){
@@ -12,8 +12,6 @@ class Solution {
             count = 1;
             maxTillNow = node.val;
         }
-
-        // maxTillNow = Math.max(maxTillNow, node.val);
 
         count += dfs(node.left, maxTillNow); 
         count += dfs(node.right, maxTillNow); 
