@@ -24,7 +24,6 @@ class Solution {
                     queue.offer(node.right);
                 }
             }
-
             ans.add(rightMostValue);
         }
 
