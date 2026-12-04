@@ -4,13 +4,11 @@ class Solution {
         ans[0] = Integer.MIN_VALUE;
 
         findMaxPath(root, ans);
-        return ans[0];
+        return ans[0];        
     }
 
-    private int findMaxPath(TreeNode node, int ans[]) {
-        if (node == null) {
-            return 0;
-        }
+    private int findMaxPath(TreeNode node, int ans[]){
+        if(node == null) return 0;
 
         int leftSum = Math.max(0, findMaxPath(node.left, ans));
         int rightSum = Math.max(0, findMaxPath(node.right, ans));
