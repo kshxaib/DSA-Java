@@ -1,22 +1,21 @@
 class Solution {
     public int kthSmallest(TreeNode root, int k) {
-        int result[] = new int[2];  //[0]: counter, [1]: element
+        int result[] = new int[2];
         inorder(root, result, k);
-
-        return result[1];        
+        return result[1];
     }
 
-    private void inorder(TreeNode node, int result[], int k){
-        if(node == null) return;
+    private void inorder(TreeNode root, int result[], int k){
+        if(root == null) return;
 
-        inorder(node.left, result, k);
+        inorder(root.left, result, k);
         result[0]++;
 
         if(result[0] == k){
-            result[1] = node.val;
+            result[1] = root.val;
             return;
         }
 
-        inorder(node.right, result, k);
+        inorder(root.right, result, k);
     }
 }
