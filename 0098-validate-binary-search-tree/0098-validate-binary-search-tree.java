@@ -1,7 +1,7 @@
 class Solution {
     public boolean isValidBST(TreeNode root) {
-        List<Integer> inorderList = new ArrayList<>();
-        inorderTraversal(root, inorderList);   
+        List<Integer> inorderList = new ArrayList<>();  
+        inorderTraversal(root, inorderList); 
 
         for(int i=1; i<inorderList.size(); i++){
             if(inorderList.get(i) <= inorderList.get(i-1)){
@@ -9,7 +9,7 @@ class Solution {
             }
         }  
 
-        return true;
+        return true;       
     }
 
     private void inorderTraversal(TreeNode node, List<Integer> inorderList){
