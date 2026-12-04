@@ -1,21 +1,27 @@
 class Solution {
     public boolean isSubtree(TreeNode root, TreeNode subRoot) {
-        String fullTree = preOrderTraversal(root);
-        String subTree = preOrderTraversal(subRoot);
+        if(subRoot == null) return true;
+        if(root == null) return false;
 
-        return fullTree.contains(subTree);
-    }
-
-    private String preOrderTraversal(TreeNode node) {
-        if (node == null) {
-            return "null";
+        if(isSameTree(root, subRoot)){
+            return true;
         }
 
-        StringBuilder sb = new StringBuilder(",");
-        sb.append(node.val);
-        sb.append(preOrderTraversal(node.left));
-        sb.append(preOrderTraversal(node.right));
+        boolean leftTree = isSubtree(root.left, subRoot);
+        boolean rightTree = isSubtree(root.right, subRoot);
 
-        return sb.toString();
+        return leftTree || rightTree;
+    }
+
+    private boolean isSameTree(TreeNode p, TreeNode q){
+        if(p == null && q == null) return true;
+        if(p == null || q == null) return false;
+
+        if(p.val != q.val) return false;
+
+        boolean left = isSameTree(p.left, q.left);
+        boolean right = isSameTree(p.right, q.right);
+
+        return left && right;
     }
 }
