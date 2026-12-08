@@ -15,6 +15,6 @@ class Solution {
             }
         }
 
-        return pq.isEmpty() ? 0 : pq.peek();
+        return pq.isEmpty() ? 0 : pq.poll();
     }
 }
