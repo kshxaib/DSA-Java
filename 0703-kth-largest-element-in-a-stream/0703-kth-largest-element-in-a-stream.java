@@ -6,7 +6,7 @@ class KthLargest {
         this.k = k;
         pq = new PriorityQueue<>();
 
-        for(int i=0; i<nums.length; i++){
+        for (int i = 0; i < nums.length; i++) {
             add(nums[i]);
         }
     }
@@ -23,3 +23,9 @@ class KthLargest {
         return pq.peek();
     }
 }
+
+/**
+ * Your KthLargest object will be instantiated and called as such:
+ * KthLargest obj = new KthLargest(k, nums);
+ * int param_1 = obj.add(val);
+ */
