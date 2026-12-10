@@ -1,36 +1,36 @@
 class Solution {
     public int leastInterval(char[] tasks, int n) {
-        Map<Character, Integer> map = new HashMap<>();
-        for(char task : tasks){
+        Map<Integer, Integer> map = new HashMap<>();
+        for(int task : tasks){
             map.put(task, map.getOrDefault(task, 0) + 1);   
         }
 
-        PriorityQueue<Integer> maxHeap = new PriorityQueue<>(Collections.reverseOrder());
+        PriorityQueue<Integer> pq = new PriorityQueue<>(
+            (a, b) -> b - a
+        );
         for(int count : map.values()){
-            maxHeap.add(count);
+            pq.add(count);
         }
 
         int time = 0;
-        while(!maxHeap.isEmpty()){
+        while(!pq.isEmpty()){
             List<Integer> temp = new ArrayList<>();
 
-            // if we add A then we can place A again at n+1 place
-            for(int i = 1; i <= n+1; i++){
-                if(!maxHeap.isEmpty()){
-                    int freq = maxHeap.poll();
+            for(int i=1; i<=n+1; i++){
+                if(!pq.isEmpty()){
+                    int freq = pq.poll();
                     freq--;
-
                     temp.add(freq);
                 }
             }
 
-            for(int i = 0; i < temp.size(); i++){
-                if(temp.get(i) > 0){
-                    maxHeap.add(temp.get(i));
+            for (int i = 0; i < temp.size(); i++) {
+                if (temp.get(i) > 0) {
+                    pq.add(temp.get(i));
                 }
             }
 
-            time += maxHeap.isEmpty() ? temp.size() : n +1;
+            time += pq.isEmpty() ? temp.size() : n +1;
         }
 
         return time;
