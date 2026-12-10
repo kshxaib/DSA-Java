@@ -1,8 +1,8 @@
-class Tweet implements Comparable<Tweet>{
+class Tweet implements Comparable<Tweet> {
     int tweetId;
     int time;
 
-    Tweet(int tweetId, int time){
+    Tweet(int tweetId, int time) {
         this.tweetId = tweetId;
         this.time = time;
     }
@@ -18,7 +18,7 @@ class User {
     HashSet<Integer> followees;
     List<Tweet> tweets;
 
-    User(int userId){
+    User(int userId) {
         this.userId = userId;
         followees = new HashSet<>();
         tweets = new LinkedList<>();
@@ -35,7 +35,7 @@ class Twitter {
     }
     
     public void postTweet(int userId, int tweetId) {
-        if(!userMap.containsKey(userId)){
+        if (!userMap.containsKey(userId)) {
             userMap.put(userId, new User(userId));
         }
 
@@ -46,32 +46,32 @@ class Twitter {
     }
     
     public List<Integer> getNewsFeed(int userId) {
-        if(!userMap.containsKey(userId)){
+        if (!userMap.containsKey(userId)) {
             return new ArrayList<>();
         }
 
         PriorityQueue<Tweet> pq = new PriorityQueue<>();
         User user = userMap.get(userId);
 
-        for(int followee : user.followees){
+        for (int followee : user.followees) {
             int count = 0;
 
-            for(Tweet tweet : userMap.get(followee).tweets){
+            for (Tweet tweet : userMap.get(followee).tweets) {
                 pq.offer(tweet);
                 count++;
 
-                if(count == 10){
+                if (count == 10) {
                     break;
                 }
             }
         }
 
         int count = 0;
-        for(Tweet tweet : user.tweets){
+        for (Tweet tweet : user.tweets) {
             pq.offer(tweet);
             count++;
 
-            if(count == 10){
+            if (count == 10) {
                 break;
             }
         }
@@ -79,7 +79,7 @@ class Twitter {
         List<Integer> result = new ArrayList<>();
         int countLatestTweets = 0;
 
-        while(!pq.isEmpty() && countLatestTweets < 10){
+        while (!pq.isEmpty() && countLatestTweets < 10) {
             result.add(pq.poll().tweetId);
             countLatestTweets++;
         }
@@ -88,11 +88,11 @@ class Twitter {
     }
     
     public void follow(int followerId, int followeeId) {
-        if(!userMap.containsKey(followerId)){
+        if (!userMap.containsKey(followerId)) {
             userMap.put(followerId, new User(followerId));
         }
 
-        if(!userMap.containsKey(followeeId)){
+        if (!userMap.containsKey(followeeId)) {
             userMap.put(followeeId, new User(followeeId));
         }
 
@@ -101,7 +101,7 @@ class Twitter {
     }
     
     public void unfollow(int followerId, int followeeId) {
-        if(!userMap.containsKey(followerId) || !userMap.containsKey(followeeId)){
+        if (!userMap.containsKey(followerId) || !userMap.containsKey(followeeId)) {
             return;
         }
 
