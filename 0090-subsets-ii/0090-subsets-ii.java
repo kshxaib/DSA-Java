@@ -1,23 +1,25 @@
 class Solution {
     public List<List<Integer>> subsetsWithDup(int[] nums) {
         List<List<Integer>> ans = new ArrayList<>();
-        Arrays.sort(nums); 
+        List<Integer> curr = new ArrayList<>();
 
-        findSubsets(nums, ans, new ArrayList<>(), 0);
+        Arrays.sort(nums);
+
+        findSubsets(ans, curr, nums, 0);
         return ans;
     }
 
-    public void findSubsets(int[] nums, List<List<Integer>> ans, List<Integer> curr, int index) {
-        ans.add(new ArrayList<>(curr)); 
+    public void findSubsets(List<List<Integer>> ans, List<Integer> curr, int nums[], int index){
+        ans.add(new ArrayList<>(curr));
 
-        for (int i = index; i < nums.length; i++) {
-            if (i > index && nums[i] == nums[i - 1]){
+        for(int i=index; i<nums.length; i++){
+            if(i>index && nums[i] == nums[i-1]){
                 continue;
             }
 
             curr.add(nums[i]);
-            findSubsets(nums, ans, curr, i + 1);
-            curr.remove(curr.size() - 1);
+            findSubsets(ans, curr, nums, i+1);
+            curr.remove(curr.size() -1);
         }
     }
 }
