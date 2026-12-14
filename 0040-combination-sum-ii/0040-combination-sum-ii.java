@@ -2,21 +2,21 @@ class Solution {
     public List<List<Integer>> combinationSum2(int[] candidates, int target) {
         List<List<Integer>> ans = new ArrayList<>();
         List<Integer> curr = new ArrayList<>();
-        Arrays.sort(candidates);
-        int index = 0;
 
-        findCombinations(candidates, ans, curr, index, target);
+        Arrays.sort(candidates);
+
+        findCombinations(ans, curr, candidates, target, 0);
         return ans;
     }
 
-    public void findCombinations(int candidates[], List<List<Integer>> ans, List<Integer> curr, int index, int target){
+    public void findCombinations(List<List<Integer>> ans, List<Integer> curr, int candidates[], int target, int index){
         if(target == 0){
             ans.add(new ArrayList<>(curr));
             return;
         }
 
         for(int i=index; i<candidates.length; i++){
-            if(i > index && candidates[i] == candidates[i-1]){
+            if(i>index && candidates[i] == candidates[i-1]){
                 continue;
             }
 
@@ -24,7 +24,7 @@ class Solution {
                 curr.add(candidates[i]);
                 target = target - candidates[i];
 
-                findCombinations(candidates, ans, curr, i +1, target);
+                findCombinations(ans, curr, candidates, target, i+1);
                 curr.remove(curr.size() -1);
                 target = target + candidates[i];
             }
