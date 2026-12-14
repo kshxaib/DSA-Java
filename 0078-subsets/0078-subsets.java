@@ -4,7 +4,6 @@ class Solution {
         List<Integer> curr = new ArrayList<>();
 
         generateAns(nums, ans, curr, 0);
-
         return ans;
     }
 
