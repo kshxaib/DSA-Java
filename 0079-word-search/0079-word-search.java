@@ -3,10 +3,10 @@ class Solution {
         int n = board.length;
         int m = board[0].length;
 
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
-                if (board[i][j] == word.charAt(0)) {
-                    if (search(board, word, n, m, i, j, 0)) {
+        for(int i=0; i<n; i++){
+            for(int j=0; j<m; j++){
+                if(board[i][j] == word.charAt(0)){
+                    if(search(board, word, n, m, i, j, 0)){
                         return true;
                     }
                 }
@@ -16,24 +16,24 @@ class Solution {
         return false;
     }
 
-    public boolean search(char[][] board, String word, int n, int m, int i, int j, int k) {
-        if (k == word.length()) {
+    public boolean search(char board[][], String word, int n, int m, int i, int j, int index){
+        if(index == word.length()){
             return true;
         }
 
-        if (i < 0 || j < 0 || i >= n || j >= m || board[i][j] != word.charAt(k)) {
+        if(i<0 || j<0 || i>=n || j>=m || board[i][j] != word.charAt(index)){
             return false;
         }
 
         char temp = board[i][j];
-        board[i][j] = '#'; // mark visited
+        board[i][j] = '#';
 
-        boolean down = search(board, word, n, m, i + 1, j, k + 1);
-        boolean up = search(board, word, n, m, i - 1, j, k + 1);
-        boolean right = search(board, word, n, m, i, j + 1, k + 1);
-        boolean left = search(board, word, n, m, i, j - 1, k + 1);
+        boolean down = search(board, word, n, m, i + 1, j, index + 1);
+        boolean up = search(board, word, n, m, i - 1, j, index + 1);
+        boolean right = search(board, word, n, m, i, j + 1, index + 1);
+        boolean left = search(board, word, n, m, i, j - 1, index + 1);
 
-        board[i][j] = temp; // restore
+        board[i][j] = temp; 
 
         return down || up || right || left;
     }
