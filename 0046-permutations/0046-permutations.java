@@ -2,13 +2,13 @@ class Solution {
     public List<List<Integer>> permute(int[] nums) {
         List<List<Integer>> ans = new ArrayList<>();
         List<Integer> curr = new ArrayList<>();
-        boolean[] used = new boolean[nums.length];
+        boolean used[] = new boolean[nums.length];
 
-        generateAns(nums, ans, curr, used);
+        generateAns(ans, curr, used, nums);
         return ans;
     }
 
-    public void generateAns(int[] nums, List<List<Integer>> ans, List<Integer> curr, boolean[] used) {
+    public void generateAns(List<List<Integer>> ans, List<Integer> curr, boolean used[], int nums[]){
         if(curr.size() == nums.length){
             ans.add(new ArrayList<>(curr));
             return;
@@ -22,9 +22,9 @@ class Solution {
             curr.add(nums[i]);
             used[i] = true;
 
-            generateAns(nums, ans, curr, used);
+            generateAns(ans, curr, used, nums);
 
-            curr.remove(curr.size() - 1);
+            curr.remove(curr.size() -1);
             used[i] = false;
         }
     }
