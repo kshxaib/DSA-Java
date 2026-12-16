@@ -1,40 +1,47 @@
 class Solution {
-    public List<String> findWords(char[][] board, String[] words) {
-        int n = board.length;
-        int m = board[0].length;
+    class TrieNode {
+        TrieNode children[];
+        boolean isEnd;
+        String word;
 
-        List<String> ans = new ArrayList<>();
-
-        for(String word : words){
-            insert(word);
+        TrieNode() {
+            children = new TrieNode[26];
+            isEnd = false;
+            word = "";
         }
-
-        for(int i=0; i<n; i++){
-            for(int j=0; j<m; j++){
-                int index = board[i][j] - 'a';
-
-                if(root.children[index] != null){
-                    TrieNode curr = root;
-                    findWord(board, i, j, curr, ans);
-                }
-            }
-        }
-
-        return ans;
     }
 
-    public void findWord(char board[][], int i, int j, TrieNode curr, List<String> ans){
-        if(i < 0 || i >= board.length || j < 0 || j >= board[0].length){
+    TrieNode root = new TrieNode();
+
+    public void insert(String word) {
+        TrieNode curr = root;
+
+        for (char ch : word.toCharArray()) {
+            int index = ch - 'a';
+
+            if (curr.children[index] == null) {
+                curr.children[index] = new TrieNode();
+            }
+
+            curr = curr.children[index];
+        }
+
+        curr.word = word;
+        curr.isEnd = true;
+    }
+
+    public void findWord(char board[][], int i, int j, TrieNode curr, List<String> ans) {
+        if (i < 0 || i >= board.length || j < 0 || j >= board[0].length) {
             return;
         }
 
-        if(board[i][j] == '#' || curr.children[board[i][j] - 'a'] == null){
+        if (board[i][j] == '#' || curr.children[board[i][j] - 'a'] == null) {
             return;
         }
 
         curr = curr.children[board[i][j] - 'a'];
 
-        if(curr.isEnd == true){
+        if (curr.isEnd == true) {
             ans.add(curr.word);
             curr.isEnd = false;
         }
@@ -50,34 +57,27 @@ class Solution {
         board[i][j] = temp;
     }
 
-    class TrieNode{
-        TrieNode children[];
-        boolean isEnd;
-        String word;
+    public List<String> findWords(char[][] board, String[] words) {
+        int n = board.length;
+        int m = board[0].length;
 
-        TrieNode(){
-            children = new TrieNode[26];
-            isEnd = false;
-            word = "";
+        List<String> ans = new ArrayList<>();
+
+        for (String word : words) {
+            insert(word);
         }
-    }
 
-    TrieNode root = new TrieNode();
+        for(int i=0; i<n; i++){
+            for(int j=0; j<m; j++){
+                int index = board[i][j] - 'a';
 
-    public void insert(String word){
-        TrieNode curr = root;
-
-        for(char ch : word.toCharArray()){
-            int index = ch - 'a';
-
-            if(curr.children[index] == null){
-                curr.children[index] = new TrieNode();
+                if(root.children[index] != null){
+                    TrieNode curr = root;
+                    findWord(board, i, j, curr, ans);
+                }
             }
-
-            curr = curr.children[index];
         }
 
-        curr.word = word;
-        curr.isEnd = true;
+        return ans;
     }
 }
