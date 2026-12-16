@@ -1,8 +1,6 @@
 class Solution {
     public Node cloneGraph(Node node) {
-        if(node == null){
-            return null;
-        }
+        if(node == null) return null;
 
         HashMap<Node, Node> map = new HashMap<>();
         Queue<Node> queue = new LinkedList<>();
@@ -11,11 +9,10 @@ class Solution {
         map.put(node, clone);
         queue.offer(node);
 
-        while(!queue.isEmpty()){
+        while (!queue.isEmpty()) {
             Node curr = queue.poll();
 
             for(Node neighbor : curr.neighbors){
-
                 if(!map.containsKey(neighbor)){
                     Node neighborClone = new Node(neighbor.val);
                     map.put(neighbor, neighborClone);
@@ -23,12 +20,12 @@ class Solution {
                 }
 
                 Node cloned = map.get(curr);
-                Node neighborClone = map.get(neighbor);
+                Node neighborCloned = map.get(neighbor);
 
-                cloned.neighbors.add(neighborClone);
-            }
-        }
+                cloned.neighbors.add(neighborCloned); 
+            }           
+        }  
 
-        return clone;
+        return clone;      
     }
 }
