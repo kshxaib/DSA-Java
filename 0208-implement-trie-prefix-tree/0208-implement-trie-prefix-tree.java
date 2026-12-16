@@ -1,5 +1,5 @@
 class Trie {
-    class TrieNode{
+    public class TrieNode{
         TrieNode children[];
         boolean isEnd;
 
@@ -14,7 +14,7 @@ class Trie {
     public Trie() {
         root = new TrieNode();
     }
-    
+
     public void insert(String word) {
         TrieNode curr = root;
 
@@ -23,7 +23,7 @@ class Trie {
 
             if(curr.children[index] == null){
                 curr.children[index] = new TrieNode();
-            }
+            } 
 
             curr = curr.children[index];
         }
@@ -53,7 +53,7 @@ class Trie {
         for(char ch : prefix.toCharArray()){
             int index = ch - 'a';
 
-            if(curr.children[index] == null){
+            if (curr.children[index] == null) {
                 return false;
             }
 
