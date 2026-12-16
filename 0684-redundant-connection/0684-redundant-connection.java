@@ -23,7 +23,7 @@ class Solution {
         return new int[] {};
     }
 
-    private boolean dfs(List<List<Integer>> adj, boolean[] visited, int u, int v){
+    public boolean dfs(List<List<Integer>> adj, boolean visited[], int u, int v){
         visited[u] = true;
 
         if(u == v){
@@ -38,6 +38,6 @@ class Solution {
             }
         }
 
-        return false;   
+        return false;
     }
 }
