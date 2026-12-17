@@ -1,6 +1,8 @@
 class Solution {
     public int[] findOrder(int numCourses, int[][] prerequisites) {
         List<List<Integer>> adj = new ArrayList<>();
+        int indegree[] = new int[numCourses];
+
         for(int i=0; i<numCourses; i++){
             adj.add(new ArrayList<>());
         }
@@ -9,15 +11,8 @@ class Solution {
             int course = edge[0];
             int prerequisite = edge[1];
 
-            // prerequisite -> course
             adj.get(prerequisite).add(course);
-        }
-
-        int indegree[] = new int[numCourses];
-        for(int i=0; i<numCourses; i++){
-            for(int neighbour : adj.get(i)){
-                indegree[neighbour]++;
-            }
+            indegree[course]++;
         }
 
         Queue<Integer> queue = new LinkedList<>();
@@ -28,26 +23,21 @@ class Solution {
         }
 
         int order[] = new int[numCourses];
-        int index = 0;
-        
+        int count = 0;
+
         while(!queue.isEmpty()){
             int curr = queue.poll();
-            order[index] = curr;
-            index++;
+            order[count] = curr;
+            count++;
 
-            for(int neighbour : adj.get(curr)){
+            for (int neighbour : adj.get(curr)) { // : decrement dependent courses
                 indegree[neighbour]--;
-                if(indegree[neighbour] == 0){
+                if (indegree[neighbour] == 0) {
                     queue.offer(neighbour);
                 }
             }
         }
 
-        // cycle exists
-        if(index != numCourses){
-            return new int[]{};
-        }
-
-        return order;
+        return (count == numCourses) ? order : new int[]{};
     }
 }
