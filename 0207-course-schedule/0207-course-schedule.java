@@ -1,6 +1,7 @@
 class Solution {
     public boolean canFinish(int numCourses, int[][] prerequisites) {
-        List<List<Integer>> adj = new ArrayList<>(); // [course]->[neighbors]
+        List<List<Integer>> adj = new ArrayList<>();
+        int indegree[] = new int[numCourses];
 
         for(int i=0; i<numCourses; i++){
             adj.add(new ArrayList<>());
@@ -10,14 +11,8 @@ class Solution {
             int course = edge[0];
             int prerequisite = edge[1];
 
-            adj.get(prerequisite).add(course);  // prerequisite -> course
-        }
-
-        int indegree[] = new int[numCourses];
-        for(int i=0; i<numCourses; i++){
-            for(int neighbor : adj.get(i)){
-                indegree[neighbor]++;
-            }
+            adj.get(prerequisite).add(course);
+            indegree[course]++;
         }
 
         Queue<Integer> queue = new LinkedList<>();
