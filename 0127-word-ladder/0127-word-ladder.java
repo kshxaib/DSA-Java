@@ -1,6 +1,9 @@
 class Solution {
     public int ladderLength(String beginWord, String endWord, List<String> wordList) {
-        Set<String> set = new HashSet<>(wordList);
+        HashSet<String> set = new HashSet<>();
+        for(int i=0; i<wordList.size(); i++){
+            set.add(wordList.get(i));
+        }
 
         if(!set.contains(endWord)){
             return 0;
@@ -21,7 +24,7 @@ class Solution {
                     return steps;
                 }
 
-                char arr[] = curr.toCharArray();   
+                char arr[] = curr.toCharArray();
                 for(int j=0; j<arr.length; j++){
                     char original = arr[j];
 
@@ -36,7 +39,7 @@ class Solution {
                     }
 
                     arr[j] = original;
-                }             
+                }
             }
 
             steps++;
