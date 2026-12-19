@@ -4,7 +4,6 @@ class Solution {
 
         boolean visited[][] = new boolean[n][n];
 
-        // [maximum time so far, row, col]
         PriorityQueue<int[]> pq = new PriorityQueue<>(
             (a, b) -> a[0] - b[0]
         );
@@ -17,26 +16,26 @@ class Solution {
         while(!pq.isEmpty()){
             int curr[] = pq.poll();
             int time = curr[0];
-            int row = curr[1];
-            int col = curr[2];
+            int i = curr[1];
+            int j = curr[2];
 
-            if(visited[row][col]){
+            if(visited[i][j]){
                 continue;
             }
 
-            visited[row][col] = true;
+            visited[i][j] = true;
 
-            if (row == n - 1 && col == n - 1) {
+            if(i==n-1 && j==n-1){
                 return time;
             }
 
-            for(int i=0; i<4; i++){
-                int newRow = row + dRow[i];
-                int newCol = col + dCol[i];
+            for(int k=0; k<4; k++){
+                int newRow = i + dRow[k];
+                int newCol = j + dCol[k];
 
-                if (newRow >= 0 && newRow < n && newCol >= 0 && newCol < n &&!visited[newRow][newCol]){
+                if(newRow >=0 && newRow < n && newCol >=0 && newCol < n && !visited[newRow][newCol]){
                     int newTime = Math.max(time, grid[newRow][newCol]);
-                    pq.offer(new int[]{newTime, newRow, newCol});
+                    pq.offer(new int []{newTime, newRow, newCol});
                 }
             }
         }
