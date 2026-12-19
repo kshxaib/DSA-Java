@@ -4,9 +4,9 @@ class Solution {
 
         int sum = 0;
         boolean visited[] = new boolean[n];
+        int connected = 0;
 
-        // [weight, node]
-        PriorityQueue<int []> pq = new PriorityQueue<>(
+        PriorityQueue<int[]> pq = new PriorityQueue<>(
             (a, b) -> a[0] - b[0]
         );
 
@@ -23,8 +23,13 @@ class Solution {
 
             visited[node] = true;
             sum += wt;
+            connected++;
 
-            for(int neighbor = 0; neighbor < n; neighbor++){
+            if(connected == n){
+                break;
+            }
+
+            for(int neighbor=0; neighbor<n; neighbor++){
                 if(!visited[neighbor]){
                     int edgeWt = Math.abs(points[node][0] - points[neighbor][0]) + Math.abs(points[node][1] - points[neighbor][1]);
                     pq.offer(new int[] {edgeWt, neighbor});
