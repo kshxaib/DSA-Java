@@ -86,6 +86,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0424-longest-repeating-character-replacement](https://github.com/kshxaib/DSA-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/kshxaib/DSA-Java/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/kshxaib/DSA-Java/tree/master/0621-task-scheduler) |
+| [0763-partition-labels](https://github.com/kshxaib/DSA-Java/tree/master/0763-partition-labels) |
 | [0981-time-based-key-value-store](https://github.com/kshxaib/DSA-Java/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -123,6 +124,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0332-reconstruct-itinerary](https://github.com/kshxaib/DSA-Java/tree/master/0332-reconstruct-itinerary) |
 | [0424-longest-repeating-character-replacement](https://github.com/kshxaib/DSA-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/kshxaib/DSA-Java/tree/master/0567-permutation-in-string) |
+| [0763-partition-labels](https://github.com/kshxaib/DSA-Java/tree/master/0763-partition-labels) |
 | [0981-time-based-key-value-store](https://github.com/kshxaib/DSA-Java/tree/master/0981-time-based-key-value-store) |
 ## Divide and Conquer
 |  |
@@ -210,6 +212,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0287-find-the-duplicate-number](https://github.com/kshxaib/DSA-Java/tree/master/0287-find-the-duplicate-number) |
 | [0295-find-median-from-data-stream](https://github.com/kshxaib/DSA-Java/tree/master/0295-find-median-from-data-stream) |
 | [0567-permutation-in-string](https://github.com/kshxaib/DSA-Java/tree/master/0567-permutation-in-string) |
+| [0763-partition-labels](https://github.com/kshxaib/DSA-Java/tree/master/0763-partition-labels) |
 | [0922-sort-array-by-parity-ii](https://github.com/kshxaib/DSA-Java/tree/master/0922-sort-array-by-parity-ii) |
 ## Binary Search
 |  |
@@ -233,6 +236,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0055-jump-game](https://github.com/kshxaib/DSA-Java/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/kshxaib/DSA-Java/tree/master/0134-gas-station) |
 | [0621-task-scheduler](https://github.com/kshxaib/DSA-Java/tree/master/0621-task-scheduler) |
+| [0763-partition-labels](https://github.com/kshxaib/DSA-Java/tree/master/0763-partition-labels) |
 ## Dynamic Programming
 |  |
 | ------- |
