@@ -124,6 +124,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0332-reconstruct-itinerary](https://github.com/kshxaib/DSA-Java/tree/master/0332-reconstruct-itinerary) |
 | [0424-longest-repeating-character-replacement](https://github.com/kshxaib/DSA-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/kshxaib/DSA-Java/tree/master/0567-permutation-in-string) |
+| [0678-valid-parenthesis-string](https://github.com/kshxaib/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/kshxaib/DSA-Java/tree/master/0763-partition-labels) |
 | [0981-time-based-key-value-store](https://github.com/kshxaib/DSA-Java/tree/master/0981-time-based-key-value-store) |
 ## Divide and Conquer
@@ -236,6 +237,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0055-jump-game](https://github.com/kshxaib/DSA-Java/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/kshxaib/DSA-Java/tree/master/0134-gas-station) |
 | [0621-task-scheduler](https://github.com/kshxaib/DSA-Java/tree/master/0621-task-scheduler) |
+| [0678-valid-parenthesis-string](https://github.com/kshxaib/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/kshxaib/DSA-Java/tree/master/0763-partition-labels) |
 ## Dynamic Programming
 |  |
@@ -249,6 +251,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kshxaib/DSA-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/kshxaib/DSA-Java/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/kshxaib/DSA-Java/tree/master/0131-palindrome-partitioning) |
+| [0678-valid-parenthesis-string](https://github.com/kshxaib/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/kshxaib/DSA-Java/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Stack
 |  |
@@ -260,6 +263,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0143-reorder-list](https://github.com/kshxaib/DSA-Java/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kshxaib/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/kshxaib/DSA-Java/tree/master/0155-min-stack) |
+| [0678-valid-parenthesis-string](https://github.com/kshxaib/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/kshxaib/DSA-Java/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/kshxaib/DSA-Java/tree/master/0853-car-fleet) |
 ## Monotonic Stack
@@ -296,6 +300,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | ------- |
 | [0020-valid-parentheses](https://github.com/kshxaib/DSA-Java/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/kshxaib/DSA-Java/tree/master/0022-generate-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/kshxaib/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 ## Design
 |  |
 | ------- |
