@@ -52,6 +52,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0332-reconstruct-itinerary](https://github.com/kshxaib/DSA-Java/tree/master/0332-reconstruct-itinerary) |
 | [0347-top-k-frequent-elements](https://github.com/kshxaib/DSA-Java/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/kshxaib/DSA-Java/tree/master/0417-pacific-atlantic-water-flow) |
+| [0435-non-overlapping-intervals](https://github.com/kshxaib/DSA-Java/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/kshxaib/DSA-Java/tree/master/0621-task-scheduler) |
 | [0695-max-area-of-island](https://github.com/kshxaib/DSA-Java/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/kshxaib/DSA-Java/tree/master/0704-binary-search) |
@@ -105,6 +106,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0295-find-median-from-data-stream](https://github.com/kshxaib/DSA-Java/tree/master/0295-find-median-from-data-stream) |
 | [0332-reconstruct-itinerary](https://github.com/kshxaib/DSA-Java/tree/master/0332-reconstruct-itinerary) |
 | [0347-top-k-frequent-elements](https://github.com/kshxaib/DSA-Java/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/kshxaib/DSA-Java/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/kshxaib/DSA-Java/tree/master/0621-task-scheduler) |
 | [0846-hand-of-straights](https://github.com/kshxaib/DSA-Java/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/kshxaib/DSA-Java/tree/master/0853-car-fleet) |
@@ -243,6 +245,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0045-jump-game-ii](https://github.com/kshxaib/DSA-Java/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/kshxaib/DSA-Java/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/kshxaib/DSA-Java/tree/master/0134-gas-station) |
+| [0435-non-overlapping-intervals](https://github.com/kshxaib/DSA-Java/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/kshxaib/DSA-Java/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/kshxaib/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/kshxaib/DSA-Java/tree/master/0763-partition-labels) |
@@ -260,6 +263,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kshxaib/DSA-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/kshxaib/DSA-Java/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/kshxaib/DSA-Java/tree/master/0131-palindrome-partitioning) |
+| [0435-non-overlapping-intervals](https://github.com/kshxaib/DSA-Java/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/kshxaib/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/kshxaib/DSA-Java/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Stack
