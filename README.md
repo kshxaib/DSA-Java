@@ -25,6 +25,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0051-n-queens](https://github.com/kshxaib/DSA-Java/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/kshxaib/DSA-Java/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/kshxaib/DSA-Java/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/kshxaib/DSA-Java/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/kshxaib/DSA-Java/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/kshxaib/DSA-Java/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/kshxaib/DSA-Java/tree/master/0079-word-search) |
@@ -96,6 +97,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | ------- |
 | [0015-3sum](https://github.com/kshxaib/DSA-Java/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/kshxaib/DSA-Java/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/kshxaib/DSA-Java/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kshxaib/DSA-Java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/kshxaib/DSA-Java/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kshxaib/DSA-Java/tree/master/0242-valid-anagram) |
@@ -596,4 +598,8 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/kshxaib/DSA-Java/tree/master/0332-reconstruct-itinerary) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/kshxaib/DSA-Java/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
