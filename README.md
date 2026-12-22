@@ -62,6 +62,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0994-rotting-oranges](https://github.com/kshxaib/DSA-Java/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/kshxaib/DSA-Java/tree/master/1046-last-stone-weight) |
 | [1584-min-cost-to-connect-all-points](https://github.com/kshxaib/DSA-Java/tree/master/1584-min-cost-to-connect-all-points) |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/kshxaib/DSA-Java/tree/master/1899-merge-triplets-to-form-target-triplet) |
 ## Hash Table
 |  |
 | ------- |
@@ -239,6 +240,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0621-task-scheduler](https://github.com/kshxaib/DSA-Java/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/kshxaib/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/kshxaib/DSA-Java/tree/master/0763-partition-labels) |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/kshxaib/DSA-Java/tree/master/1899-merge-triplets-to-form-target-triplet) |
 ## Dynamic Programming
 |  |
 | ------- |
