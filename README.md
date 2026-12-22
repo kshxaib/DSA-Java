@@ -55,6 +55,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0704-binary-search](https://github.com/kshxaib/DSA-Java/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/kshxaib/DSA-Java/tree/master/0739-daily-temperatures) |
 | [0778-swim-in-rising-water](https://github.com/kshxaib/DSA-Java/tree/master/0778-swim-in-rising-water) |
+| [0846-hand-of-straights](https://github.com/kshxaib/DSA-Java/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/kshxaib/DSA-Java/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/kshxaib/DSA-Java/tree/master/0875-koko-eating-bananas) |
 | [0922-sort-array-by-parity-ii](https://github.com/kshxaib/DSA-Java/tree/master/0922-sort-array-by-parity-ii) |
@@ -88,6 +89,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0567-permutation-in-string](https://github.com/kshxaib/DSA-Java/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/kshxaib/DSA-Java/tree/master/0621-task-scheduler) |
 | [0763-partition-labels](https://github.com/kshxaib/DSA-Java/tree/master/0763-partition-labels) |
+| [0846-hand-of-straights](https://github.com/kshxaib/DSA-Java/tree/master/0846-hand-of-straights) |
 | [0981-time-based-key-value-store](https://github.com/kshxaib/DSA-Java/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -101,6 +103,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0332-reconstruct-itinerary](https://github.com/kshxaib/DSA-Java/tree/master/0332-reconstruct-itinerary) |
 | [0347-top-k-frequent-elements](https://github.com/kshxaib/DSA-Java/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/kshxaib/DSA-Java/tree/master/0621-task-scheduler) |
+| [0846-hand-of-straights](https://github.com/kshxaib/DSA-Java/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/kshxaib/DSA-Java/tree/master/0853-car-fleet) |
 | [0922-sort-array-by-parity-ii](https://github.com/kshxaib/DSA-Java/tree/master/0922-sort-array-by-parity-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/kshxaib/DSA-Java/tree/master/0973-k-closest-points-to-origin) |
@@ -240,6 +243,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0621-task-scheduler](https://github.com/kshxaib/DSA-Java/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/kshxaib/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/kshxaib/DSA-Java/tree/master/0763-partition-labels) |
+| [0846-hand-of-straights](https://github.com/kshxaib/DSA-Java/tree/master/0846-hand-of-straights) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/kshxaib/DSA-Java/tree/master/1899-merge-triplets-to-form-target-triplet) |
 ## Dynamic Programming
 |  |
