@@ -123,6 +123,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kshxaib/DSA-Java/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/kshxaib/DSA-Java/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/kshxaib/DSA-Java/tree/master/0022-generate-parentheses) |
+| [0043-multiply-strings](https://github.com/kshxaib/DSA-Java/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/kshxaib/DSA-Java/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/kshxaib/DSA-Java/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/kshxaib/DSA-Java/tree/master/0079-word-search) |
@@ -337,6 +338,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/kshxaib/DSA-Java/tree/master/0002-add-two-numbers) |
+| [0043-multiply-strings](https://github.com/kshxaib/DSA-Java/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/kshxaib/DSA-Java/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kshxaib/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/kshxaib/DSA-Java/tree/master/0202-happy-number) |
@@ -621,4 +623,8 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 |  |
 | ------- |
 | [1851-minimum-interval-to-include-each-query](https://github.com/kshxaib/DSA-Java/tree/master/1851-minimum-interval-to-include-each-query) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/kshxaib/DSA-Java/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
