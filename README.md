@@ -21,6 +21,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0042-trapping-rain-water](https://github.com/kshxaib/DSA-Java/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/kshxaib/DSA-Java/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/kshxaib/DSA-Java/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/kshxaib/DSA-Java/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/kshxaib/DSA-Java/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/kshxaib/DSA-Java/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/kshxaib/DSA-Java/tree/master/0053-maximum-subarray) |
@@ -193,6 +194,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/kshxaib/DSA-Java/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/kshxaib/DSA-Java/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/kshxaib/DSA-Java/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/kshxaib/DSA-Java/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/kshxaib/DSA-Java/tree/master/0085-maximal-rectangle) |
@@ -339,6 +341,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | ------- |
 | [0002-add-two-numbers](https://github.com/kshxaib/DSA-Java/tree/master/0002-add-two-numbers) |
 | [0043-multiply-strings](https://github.com/kshxaib/DSA-Java/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/kshxaib/DSA-Java/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/kshxaib/DSA-Java/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kshxaib/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/kshxaib/DSA-Java/tree/master/0202-happy-number) |
