@@ -284,6 +284,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kshxaib/DSA-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/kshxaib/DSA-Java/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/kshxaib/DSA-Java/tree/master/0131-palindrome-partitioning) |
+| [0338-counting-bits](https://github.com/kshxaib/DSA-Java/tree/master/0338-counting-bits) |
 | [0435-non-overlapping-intervals](https://github.com/kshxaib/DSA-Java/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/kshxaib/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/kshxaib/DSA-Java/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -409,6 +410,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0191-number-of-1-bits](https://github.com/kshxaib/DSA-Java/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/kshxaib/DSA-Java/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/kshxaib/DSA-Java/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/kshxaib/DSA-Java/tree/master/0338-counting-bits) |
 ## Pigeonhole Principle
 |  |
 | ------- |
