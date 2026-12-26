@@ -42,6 +42,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0128-longest-consecutive-sequence](https://github.com/kshxaib/DSA-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/kshxaib/DSA-Java/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/kshxaib/DSA-Java/tree/master/0134-gas-station) |
+| [0136-single-number](https://github.com/kshxaib/DSA-Java/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kshxaib/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kshxaib/DSA-Java/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kshxaib/DSA-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -398,6 +399,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | ------- |
 | [0078-subsets](https://github.com/kshxaib/DSA-Java/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/kshxaib/DSA-Java/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/kshxaib/DSA-Java/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/kshxaib/DSA-Java/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
