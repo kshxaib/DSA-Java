@@ -359,6 +359,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0150-evaluate-reverse-polish-notation](https://github.com/kshxaib/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/kshxaib/DSA-Java/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/kshxaib/DSA-Java/tree/master/0268-missing-number) |
+| [0371-sum-of-two-integers](https://github.com/kshxaib/DSA-Java/tree/master/0371-sum-of-two-integers) |
 | [0973-k-closest-points-to-origin](https://github.com/kshxaib/DSA-Java/tree/master/0973-k-closest-points-to-origin) |
 ## Backtracking
 |  |
@@ -413,6 +414,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0268-missing-number](https://github.com/kshxaib/DSA-Java/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/kshxaib/DSA-Java/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/kshxaib/DSA-Java/tree/master/0338-counting-bits) |
+| [0371-sum-of-two-integers](https://github.com/kshxaib/DSA-Java/tree/master/0371-sum-of-two-integers) |
 ## Pigeonhole Principle
 |  |
 | ------- |
