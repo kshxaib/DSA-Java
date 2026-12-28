@@ -281,6 +281,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0045-jump-game-ii](https://github.com/kshxaib/DSA-Java/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/kshxaib/DSA-Java/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/kshxaib/DSA-Java/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/kshxaib/DSA-Java/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/kshxaib/DSA-Java/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kshxaib/DSA-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/kshxaib/DSA-Java/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -357,6 +358,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0043-multiply-strings](https://github.com/kshxaib/DSA-Java/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/kshxaib/DSA-Java/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/kshxaib/DSA-Java/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/kshxaib/DSA-Java/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kshxaib/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/kshxaib/DSA-Java/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/kshxaib/DSA-Java/tree/master/0268-missing-number) |
@@ -653,4 +655,8 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | ------- |
 | [0043-multiply-strings](https://github.com/kshxaib/DSA-Java/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/kshxaib/DSA-Java/tree/master/0054-spiral-matrix) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/kshxaib/DSA-Java/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
