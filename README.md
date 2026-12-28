@@ -63,6 +63,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0695-max-area-of-island](https://github.com/kshxaib/DSA-Java/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/kshxaib/DSA-Java/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/kshxaib/DSA-Java/tree/master/0739-daily-temperatures) |
+| [0746-min-cost-climbing-stairs](https://github.com/kshxaib/DSA-Java/tree/master/0746-min-cost-climbing-stairs) |
 | [0778-swim-in-rising-water](https://github.com/kshxaib/DSA-Java/tree/master/0778-swim-in-rising-water) |
 | [0846-hand-of-straights](https://github.com/kshxaib/DSA-Java/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/kshxaib/DSA-Java/tree/master/0853-car-fleet) |
@@ -289,6 +290,7 @@ It includes detailed examples, explanations, and solutions for a variety of DSA 
 | [0338-counting-bits](https://github.com/kshxaib/DSA-Java/tree/master/0338-counting-bits) |
 | [0435-non-overlapping-intervals](https://github.com/kshxaib/DSA-Java/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/kshxaib/DSA-Java/tree/master/0678-valid-parenthesis-string) |
+| [0746-min-cost-climbing-stairs](https://github.com/kshxaib/DSA-Java/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/kshxaib/DSA-Java/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Stack
 |  |
